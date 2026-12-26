@@ -1,11 +1,21 @@
-<div align="center">
+# Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Live Site:** [https://amarnath-portfolio-lake.vercel.app](https://amarnath-portfolio-lake.vercel.app)
 
-  <h1>Built with AI Studio</h2>
+A modern, responsive personal portfolio showcasing my technical skills, projects, achievements, and development journey. Built using React, TypeScript, Vite, Tailwind CSS, and Framer Motion, featuring a clean UI, smooth animations, live GitHub repository integration, and an interview-ready multi-format resume builder.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4
+- **Animations & Icons:** Framer Motion, Lucide React
+- **Deployment:** Vercel
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
+```bash
+npm install
+npm run dev
+```
 
-</div>
+## Production Build
+```bash
+npm run build
+```

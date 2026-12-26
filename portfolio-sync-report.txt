@@ -1,0 +1,60 @@
+PORTFOLIO SYNC EXPORT REPORT
+===========================
+Archive: portfolio-sync.zip
+Archive size: 43198 bytes
+Total included files: 20
+
+INCLUDED FILES (EXACT FOLDER STRUCTURE PRESERVED)
+-------------------------------------------------
+- src/index.css (4320 bytes, sha256: a870a4b5401772dbae95721d6f58fd91ff5f8b2427c25a5bba4dbe1a1f26fad9)
+- src/utils/configHelpers.ts (1348 bytes, sha256: 8cf69c48b3ff6b97b1d6bcfa5d5a090fe8ffe41d3e17794461fc2da79c2b8a05)
+- src/components/fx/CustomCursor.tsx (2531 bytes, sha256: fefc1f5f992e24ffad3bd3ec451df17374ccd4254b4f02cbf86f26ed78f41078)
+- src/components/fx/LoadingScreen.tsx (2092 bytes, sha256: ef4259faf9c04de1fcce331b1aae07105ed8c2e423a44e3a0e5ea0cb3138bbe7)
+- src/components/fx/ParticleBackground.tsx (5167 bytes, sha256: 0784d443c5056d5505fd614a49c124660d6e3c79333655a5d09e4b6a321cb409)
+- src/components/layout/Footer.tsx (4088 bytes, sha256: 7ab4000e1cc061901ef78bfa2c0e36904a296e76ae957860415ed1dbe9bfec78)
+- src/components/layout/Navbar.tsx (9768 bytes, sha256: 6dc774b56459711036c23c56d0412f72af3d08c11f4fe9f0271b8bbb902fa000)
+- src/components/resume/ResumeModal.tsx (41514 bytes, sha256: ede757a1a8f465093be159bc3be8aeddb49d12e7d04d1de599658b414d8a2e04)
+- src/components/ui/SectionWrapper.tsx (1616 bytes, sha256: 86075b5ffa6fcc1e60279fac07a072920a09dec048fa148e4d00dae618bcf9bf)
+- src/components/sections/AchievementsSection.tsx (3442 bytes, sha256: 9c460c15438473734b8d83a4bcac5a19c3d44027aae4d32ac1aaac64d0730471)
+- src/components/sections/ContactSection.tsx (22420 bytes, sha256: 2340d6d1e3904bf1a8006dd25c1cb36f0027224fddb0d4cfbca5647d67954aae)
+- src/components/sections/ExperienceSection.tsx (3802 bytes, sha256: 17d83e8ccd3ab7128e78ce2587e31ed6ef21f77cac88ede43d8ea4876d4b25ce)
+- src/components/sections/GitHubSection.tsx (19967 bytes, sha256: 986945f9aa4cd1d1a73d3f58a1622f991621b646dd82266b628dad923166f5d9)
+- src/components/sections/HeroSection.tsx (13405 bytes, sha256: 1fcbcd32141441b19981e855ca51155a5d6900c8ec626b4eb9e07338ad646064)
+- src/components/sections/ProjectsSection.tsx (15061 bytes, sha256: 971e183bcafad4d58774cc28925f4be22464f43a8cae7c35dd1f7e63f26ff66a)
+- src/components/sections/SkillsSection.tsx (6171 bytes, sha256: 59fb677599e550b64944d93564df860e2f04620752fabba614258ae952d22c4a)
+- public/favicon.svg (1011 bytes, sha256: cfce13f95a75ed850b8c990d195c62cb20aa7bd74dac503b8974c341ec58f720)
+- public/robots.txt (88 bytes, sha256: b7e5842e64c46c9ed939e059b6c99ca9d1afb7adcc04e8f25b7a7e31f567ec36)
+- public/sitemap.xml (252 bytes, sha256: c675116191211b610605103e0e36d5361674d0dd612b02e3e467bd03f7ef1723)
+- index.html (3828 bytes, sha256: fe64b5fb8e345117393d8a8cb4b92b20c7061320d85289f33071252ab8ad4015)
+
+EXCLUDED src/data/* FILES (CONFIRMED UNCHANGED VS. REMOTE main AT 0473fcb)
+--------------------------------------------------------------------------
+- src/data/achievementsData.ts (excluded - unchanged)
+- src/data/portfolioConfig.ts (excluded - unchanged)
+- src/data/projectsData.ts (excluded - unchanged)
+- src/data/skillsData.ts (excluded - unchanged)
+- src/data/timelineData.ts (excluded - unchanged)
+
+OTHER EXCLUDED FILES & DIRECTORIES
+----------------------------------
+- package.json
+- package-lock.json
+- bun.lock
+- tsconfig.json (and all TypeScript configuration files)
+- vite.config.ts
+- eslint.config.js (unchanged vs. remote)
+- README.md (unchanged vs. remote)
+- .gitignore
+- metadata.json
+- .env.example
+- node_modules/
+- dist/
+- .aistudio/
+- All other unchanged files under src/ (App.tsx, main.tsx, vite-env.d.ts, types/portfolio.ts, projects/ProjectIllustration.tsx, sections/AboutSection.tsx, fx/ScrollProgress.tsx)
+
+VERIFICATION
+------------
+- No project source files were modified.
+- No GitHub connection, commit, push, or deployment was performed.
+- index.html contains only intended portfolio SEO, favicon, font, OpenGraph, Twitter Card, and JSON-LD metadata.
+- Zero src/data/* files are present inside portfolio-sync.zip.
